@@ -1,0 +1,32 @@
+/* MainLayout Styles */
+
+.main-layout {
+  min-height: 100vh;
+  background-color: var(--color-bg-primary);
+}
+
+/* Content Area */
+.content-area {
+  padding: var(--spacing-lg);
+  background-color: var(--color-bg-primary);
+  min-height: calc(100vh - var(--topbar-height));
+}
+
+.content-wrapper {
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  animation: fadeIn var(--duration-base) var(--ease-out);
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .content-area {
+    padding: var(--spacing-md);
+  }
+}
+
+@media (max-width: 768px) {
+  .content-area {
+    padding: var(--spacing-sm);
+  }
+}

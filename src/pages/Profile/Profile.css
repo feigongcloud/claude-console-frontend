@@ -1,0 +1,27 @@
+/* Profile Page Styles */
+
+.profile-page {
+  animation: fadeIn var(--duration-base) var(--ease-out);
+}
+
+.profile-page .ant-card {
+  background-color: var(--color-bg-secondary);
+  border: 1px solid var(--color-border-primary);
+}
+
+.profile-page .ant-descriptions-bordered .ant-descriptions-item-label {
+  background-color: var(--color-bg-tertiary);
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-medium);
+}
+
+.profile-page .ant-descriptions-bordered .ant-descriptions-item-content {
+  background-color: var(--color-bg-secondary);
+  color: var(--color-text-primary);
+}
+
+.text-mono {
+  font-family: var(--font-family-mono);
+  font-size: 12px;
+  color: var(--color-accent-cyan);
+}

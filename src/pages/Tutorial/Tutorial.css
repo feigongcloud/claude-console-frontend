@@ -1,0 +1,513 @@
+.tutorial-page {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.page-header {
+  margin-bottom: 24px;
+}
+
+.page-header h1 {
+  font-size: 36px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 8px;
+}
+
+.page-description {
+  font-size: 16px;
+  color: #6b7280;
+  margin: 0;
+}
+
+/* Selector Cards */
+.selector-card {
+  margin-bottom: 16px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* AI Assistant Buttons */
+.ai-button {
+  height: auto;
+  padding: 16px 24px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  background: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.ai-button:hover {
+  border-color: #3b82f6;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.15);
+  transform: translateY(-2px);
+}
+
+.ai-button-active {
+  border-color: #3b82f6;
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+}
+
+.ai-button-active .ai-button-content span,
+.ai-button-active .ai-icon {
+  color: #ffffff !important;
+}
+
+.ai-button-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ai-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.ai-icon-small {
+  width: 24px;
+  height: 24px;
+  font-size: 12px;
+  margin-right: 8px;
+  display: inline-flex;
+  vertical-align: middle;
+}
+
+.ai-icon-claude {
+  background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);
+  color: #ffffff;
+}
+
+.ai-icon-codex {
+  background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+  color: #ffffff;
+}
+
+.ai-icon-gemini {
+  background: linear-gradient(135deg, #7c3aed 0%, #8b5cf6 100%);
+  color: #ffffff;
+}
+
+.ai-button-content span {
+  font-size: 15px;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+/* OS Buttons */
+.selector-card button {
+  transition: all 0.3s ease;
+}
+
+.os-button-active {
+  border-color: #3b82f6;
+  color: #3b82f6;
+  background: #eff6ff;
+}
+
+/* Tutorial Content */
+.tutorial-content {
+  margin-top: 32px;
+}
+
+.tutorial-header {
+  margin-bottom: 32px;
+}
+
+.tutorial-header h2 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.tutorial-header p {
+  font-size: 16px;
+  color: #6b7280;
+  margin: 0;
+}
+
+/* Alert Cards */
+.alert-card {
+  margin-bottom: 24px;
+  border-radius: 8px;
+  border-left: 4px solid #3b82f6;
+}
+
+.alert-info {
+  background: #eff6ff;
+  border-left-color: #3b82f6;
+}
+
+.alert-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 12px;
+}
+
+.alert-card p {
+  color: #4b5563;
+  margin-bottom: 16px;
+}
+
+/* Tutorial Steps */
+.tutorial-step {
+  margin-bottom: 48px;
+  scroll-margin-top: 80px;
+}
+
+.step-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.step-number {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.step-header h3 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0;
+}
+
+.step-description {
+  font-size: 16px;
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+.tutorial-step h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 24px 0 12px;
+}
+
+.tutorial-step h5 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #374151;
+  margin: 16px 0 8px;
+}
+
+.tutorial-step p {
+  color: #4b5563;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.tutorial-step ol,
+.tutorial-step ul {
+  color: #4b5563;
+  line-height: 1.8;
+  margin-left: 24px;
+}
+
+.tutorial-step li {
+  margin-bottom: 8px;
+}
+
+.tutorial-step code {
+  background: #f3f4f6;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 14px;
+  color: #d97706;
+}
+
+.tutorial-step a {
+  color: #3b82f6;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.tutorial-step a:hover {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+/* Method Sections */
+.method-section {
+  margin-bottom: 32px;
+}
+
+.method-subtitle {
+  font-weight: 500;
+  color: #374151;
+}
+
+.highlight-section {
+  padding: 24px;
+  background: #f9fafb;
+  border-radius: 8px;
+  border: 2px solid #e5e7eb;
+}
+
+/* Code Block */
+.code-block {
+  margin: 16px 0;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  background: #1f2937;
+}
+
+.code-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 16px;
+  background: #111827;
+  border-bottom: 1px solid #374151;
+}
+
+.code-language {
+  font-size: 12px;
+  font-weight: 500;
+  color: #9ca3af;
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+.code-header button {
+  color: #9ca3af;
+  font-size: 12px;
+}
+
+.code-header button:hover {
+  color: #ffffff;
+}
+
+.code-content {
+  margin: 0;
+  padding: 16px;
+  background: #1f2937;
+  overflow-x: auto;
+}
+
+.code-content code {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #e5e7eb;
+  background: none;
+  padding: 0;
+}
+
+/* Note Card */
+.note-card {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 16px 0;
+}
+
+.note-card h5 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.note-card ul,
+.note-card ol {
+  margin-left: 20px;
+  color: #4b5563;
+}
+
+.note-card li {
+  margin-bottom: 6px;
+}
+
+.note-card p {
+  color: #4b5563;
+  margin-bottom: 12px;
+}
+
+.note-card code {
+  background: #e5e7eb;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 13px;
+  color: #d97706;
+}
+
+/* FAQ Collapse */
+.faq-collapse {
+  margin-top: 16px;
+}
+
+.faq-collapse .ant-collapse-item {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.faq-collapse .ant-collapse-header {
+  font-weight: 500;
+  color: #1f2937;
+  padding: 16px;
+  background: #f9fafb;
+  transition: all 0.3s ease;
+}
+
+.faq-collapse .ant-collapse-header:hover {
+  background: #f3f4f6;
+}
+
+.faq-collapse .ant-collapse-content {
+  border-top: 1px solid #e5e7eb;
+}
+
+.faq-collapse .ant-collapse-content-box {
+  padding: 16px;
+}
+
+.faq-collapse ul,
+.faq-collapse ol {
+  margin-left: 20px;
+}
+
+.faq-collapse li {
+  margin-bottom: 8px;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+.faq-collapse strong {
+  color: #1f2937;
+}
+
+.faq-collapse code {
+  background: #f3f4f6;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 13px;
+  color: #d97706;
+}
+
+/* Success Card */
+.success-card {
+  background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+  border: 2px solid #10b981;
+  border-radius: 8px;
+  margin-top: 48px;
+}
+
+.success-card h3 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #065f46;
+  margin-bottom: 12px;
+}
+
+.success-card p {
+  color: #047857;
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+.success-card p:last-child {
+  margin-bottom: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .page-header h1 {
+    font-size: 28px;
+  }
+
+  .tutorial-header h2 {
+    font-size: 24px;
+  }
+
+  .step-header h3 {
+    font-size: 20px;
+  }
+
+  .tutorial-step h4 {
+    font-size: 16px;
+  }
+
+  .ai-button {
+    padding: 12px 16px;
+  }
+
+  .ai-icon {
+    width: 28px;
+    height: 28px;
+    font-size: 12px;
+  }
+
+  .ai-button-content span {
+    font-size: 14px;
+  }
+
+  .step-number {
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+  }
+
+  .highlight-section {
+    padding: 16px;
+  }
+
+  .code-content code {
+    font-size: 12px;
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tutorial-step {
+  animation: fadeIn 0.5s ease-out;
+}
+
+.selector-card {
+  animation: fadeIn 0.4s ease-out;
+}
+
+.alert-card {
+  animation: fadeIn 0.5s ease-out;
+}

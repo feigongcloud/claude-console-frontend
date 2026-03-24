@@ -1,0 +1,128 @@
+.token-billing-page {
+  padding: 24px;
+}
+
+.token-billing-page .page-header {
+  margin-bottom: 24px;
+}
+
+.token-billing-page .page-header h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.token-billing-page .page-description {
+  margin: 8px 0 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.token-billing-page .stats-card {
+  margin-bottom: 16px;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.token-billing-page .total-cost {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 0;
+}
+
+.token-billing-page .total-cost .label {
+  font-size: 16px;
+  color: #666;
+  margin-right: 12px;
+}
+
+.token-billing-page .total-cost .value {
+  font-size: 24px;
+  font-weight: 600;
+  color: #ff4d4f;
+}
+
+.token-billing-page .ant-card {
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.token-billing-page .search-card {
+  margin-bottom: 16px;
+}
+
+.token-billing-page .search-label {
+  font-weight: 500;
+  color: #333;
+}
+
+.token-billing-page .ant-table-wrapper {
+  font-size: 14px;
+}
+
+.token-billing-page .ant-table-thead > tr > th {
+  background: #fafafa;
+  font-weight: 600;
+}
+
+/* 计费参数详情样式 */
+.billing-params {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.billing-params .param-row {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+}
+
+.billing-params .param-label {
+  color: #666;
+  min-width: 90px;
+  font-weight: 500;
+}
+
+.billing-params .param-value {
+  color: #1a1a1a;
+  font-weight: 500;
+}
+
+.billing-params .param-row.cache .param-label {
+  color: #1677ff;
+}
+
+.billing-params .param-row.cache .param-value {
+  color: #1677ff;
+}
+
+/* 计费金额样式 */
+.cost-value {
+  font-weight: 600;
+  color: #ff4d4f;
+  font-size: 14px;
+}
+
+/* 修复分页器选中页码被背景色盖住的问题 */
+.token-billing-page .ant-pagination-item-active {
+  z-index: 1;
+  border-color: #1677ff;
+}
+
+.token-billing-page .ant-pagination-item-active a {
+  color: #fff;
+  font-weight: 600;
+}
+
+/* 确保分页器元素层级正确 */
+.token-billing-page .ant-table-pagination {
+  position: relative;
+}
+
+.token-billing-page .ant-pagination {
+  position: relative;
+  z-index: 1;
+}

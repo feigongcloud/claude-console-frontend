@@ -1,0 +1,108 @@
+/* TopBar Styles */
+
+.app-topbar {
+  background-color: var(--color-bg-secondary) !important;
+  border-bottom: 1px solid var(--color-border-primary);
+  padding: 0 var(--spacing-lg) !important;
+  height: var(--topbar-height) !important;
+  line-height: var(--topbar-height) !important;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Left Section */
+.topbar-left {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+  flex: 1;
+}
+
+.collapse-trigger {
+  font-size: 18px;
+  color: var(--color-text-secondary);
+  transition: color var(--duration-fast) var(--ease-in-out);
+}
+
+.collapse-trigger:hover {
+  color: var(--color-accent-cyan);
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  font-size: var(--font-size-sm);
+}
+
+.breadcrumb .ant-breadcrumb-link {
+  color: var(--color-text-secondary);
+}
+
+.breadcrumb .ant-breadcrumb-link:hover {
+  color: var(--color-accent-cyan);
+}
+
+.breadcrumb .ant-breadcrumb-separator {
+  color: var(--color-text-tertiary);
+}
+
+/* Right Section */
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.notification-bell {
+  color: var(--color-text-secondary);
+  transition: all var(--duration-fast) var(--ease-in-out);
+}
+
+.notification-bell:hover {
+  color: var(--color-accent-cyan);
+  background-color: var(--color-bg-hover) !important;
+  transform: scale(1.05);
+}
+
+.user-dropdown-trigger {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm) var(--spacing-md);
+  height: auto;
+  color: var(--color-text-primary);
+  transition: all var(--duration-fast) var(--ease-in-out);
+}
+
+.user-dropdown-trigger:hover {
+  color: var(--color-accent-cyan);
+  background-color: var(--color-bg-hover) !important;
+}
+
+.user-dropdown-trigger .user-icon {
+  font-size: 18px;
+}
+
+.user-dropdown-trigger .user-name {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .app-topbar {
+    padding: 0 var(--spacing-md) !important;
+  }
+
+  .topbar-left {
+    gap: var(--spacing-md);
+  }
+
+  .user-dropdown-trigger .user-name {
+    display: none;
+  }
+}

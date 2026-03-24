@@ -1,0 +1,139 @@
+/* Dashboard Page Styles */
+
+.dashboard-page {
+  animation: fadeIn var(--duration-base) var(--ease-out);
+}
+
+.page-header {
+  margin-bottom: var(--spacing-2xl);
+}
+
+.page-header h1 {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+  margin: 0;
+  margin-bottom: var(--spacing-xs);
+}
+
+.page-description {
+  font-size: var(--font-size-base);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+/* Dashboard cards with staggered animation */
+.dashboard-card {
+  animation: fadeIn var(--duration-base) var(--ease-out);
+  background-color: var(--color-bg-secondary);
+  border: 1px solid var(--color-border-primary);
+}
+
+.dashboard-card .ant-card-head {
+  border-bottom: 1px solid var(--color-border-primary);
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-semibold);
+}
+
+.dashboard-card .ant-card-body {
+  padding: var(--spacing-lg);
+}
+
+/* Status badge */
+.status-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+  font-family: var(--font-family-mono);
+}
+
+.status-active {
+  background-color: rgba(63, 185, 80, 0.15);
+  color: var(--color-accent-mint);
+  border: 1px solid var(--color-accent-mint);
+}
+
+.status-inactive {
+  background-color: rgba(139, 148, 158, 0.15);
+  color: var(--color-text-secondary);
+  border: 1px solid var(--color-border-primary);
+}
+
+/* Quick actions buttons */
+.dashboard-card .ant-btn {
+  height: 48px;
+  font-weight: var(--font-weight-medium);
+}
+
+.dashboard-card .ant-btn-primary {
+  box-shadow: var(--glow-cyan);
+}
+
+.dashboard-card .ant-btn:hover {
+  transform: translateY(-1px);
+  transition: var(--transition-transform);
+}
+
+/* Chart customization */
+.recharts-wrapper {
+  font-family: var(--font-family-mono);
+}
+
+/* Notification styles */
+.notification-unread {
+  background-color: rgba(88, 166, 255, 0.05) !important;
+  font-weight: 600;
+}
+
+.notification-unread:hover {
+  background-color: rgba(88, 166, 255, 0.1) !important;
+}
+
+.notification-read {
+  opacity: 0.7;
+}
+
+.notification-read:hover {
+  opacity: 0.9;
+}
+
+/* Notification detail modal */
+.ant-modal-content {
+  background-color: var(--color-bg-secondary);
+  border: 1px solid var(--color-border-primary);
+}
+
+.ant-modal-header {
+  background-color: var(--color-bg-secondary);
+  border-bottom: 1px solid var(--color-border-primary);
+}
+
+.ant-modal-title {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-semibold);
+}
+
+.ant-modal-close {
+  color: var(--color-text-secondary);
+}
+
+.ant-modal-close:hover {
+  color: var(--color-text-primary);
+}
+
+.ant-modal-footer {
+  border-top: 1px solid var(--color-border-primary);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .page-header h1 {
+    font-size: var(--font-size-xl);
+  }
+
+  .dashboard-card .ant-card-body {
+    padding: var(--spacing-md);
+  }
+}

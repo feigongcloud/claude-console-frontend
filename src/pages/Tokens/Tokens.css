@@ -1,0 +1,326 @@
+.tokens-page {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.page-header {
+  margin-bottom: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.page-header > div:first-child {
+  flex: 1;
+}
+
+.page-header h1 {
+  font-size: 36px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 8px;
+}
+
+.page-description {
+  font-size: 16px;
+  color: #6b7280;
+  margin: 0 0 16px 0;
+}
+
+/* Enterprise Tip */
+.enterprise-tip {
+  margin-bottom: 24px;
+  border-radius: 8px;
+}
+
+.enterprise-tip a {
+  color: #3b82f6;
+  font-weight: 500;
+}
+
+/* Token Card */
+.token-card {
+  margin-bottom: 24px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Token Input Cell (Table) */
+.token-input-cell {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 13px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  cursor: text;
+}
+
+.token-input-cell:focus {
+  background: #ffffff;
+  border-color: #3b82f6;
+}
+
+.token-section {
+  margin-bottom: 24px;
+}
+
+.token-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 8px;
+}
+
+.token-input {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 14px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+}
+
+.token-input:focus {
+  background: #ffffff;
+}
+
+.token-actions {
+  margin-bottom: 16px;
+}
+
+.vip-api-section {
+  padding-top: 16px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.vip-tip {
+  color: #6b7280;
+  font-size: 14px;
+  margin: 0;
+  line-height: 1.8;
+}
+
+.vip-url {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 4px 8px;
+  background: #eff6ff;
+  color: #3b82f6;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 13px;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+/* Quick Use Card */
+.quick-use-card {
+  margin-bottom: 24px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.quick-use-card h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 16px;
+}
+
+.tool-selector {
+  margin-bottom: 16px;
+}
+
+/* Token Selector */
+.token-selector {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+  padding: 12px;
+  background: #f9fafb;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+}
+
+.token-selector span {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.token-selector .ant-select {
+  flex: 1;
+  max-width: 500px;
+}
+
+.code-block {
+  background: #1f2937;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+  overflow-x: auto;
+  border: 1px solid #374151;
+}
+
+.code-content {
+  margin: 0;
+}
+
+.code-content code {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #e5e7eb;
+  display: block;
+  white-space: pre;
+}
+
+.tutorial-tip {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 0;
+}
+
+.tutorial-tip button {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Usage Record Card */
+.usage-record-card {
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.usage-record-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.usage-record-header h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 8px;
+}
+
+.usage-description {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .page-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .page-header h1 {
+    font-size: 28px;
+  }
+
+  .page-header .ant-btn-lg {
+    width: 100%;
+  }
+
+  .token-input,
+  .token-input-cell {
+    font-size: 12px;
+  }
+
+  .token-selector {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .token-selector .ant-select {
+    width: 100%;
+    max-width: none;
+  }
+
+  .quick-use-card h2,
+  .usage-record-header h2 {
+    font-size: 18px;
+  }
+
+  .code-content code {
+    font-size: 12px;
+  }
+
+  .usage-record-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .usage-record-header button {
+    width: 100%;
+  }
+
+  .vip-url {
+    display: block;
+    margin-left: 0;
+    margin-top: 8px;
+    word-break: break-all;
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.enterprise-tip,
+.token-card,
+.quick-use-card,
+.usage-record-card {
+  animation: fadeIn 0.4s ease-out;
+}
+
+/* Copy Button Enhancement */
+.token-section .ant-space-compact .ant-btn {
+  font-weight: 500;
+}
+
+.token-section .ant-space-compact .ant-btn:hover {
+  background: #3b82f6;
+  color: #ffffff;
+  border-color: #3b82f6;
+}
+
+/* Tool Selector Buttons */
+.tool-selector .ant-btn-lg {
+  height: 44px;
+  padding: 0 24px;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.tool-selector .ant-btn-default:hover {
+  border-color: #3b82f6;
+  color: #3b82f6;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.15);
+}
+
+.tool-selector .ant-btn-primary {
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  border: none;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+.tool-selector .ant-btn-primary:hover {
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(59, 130, 246, 0.4);
+}

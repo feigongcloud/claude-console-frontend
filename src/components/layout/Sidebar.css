@@ -1,0 +1,148 @@
+/* Sidebar Styles */
+
+.app-sidebar {
+  background-color: var(--color-bg-secondary) !important;
+  border-right: 1px solid var(--color-border-primary);
+  display: flex;
+  flex-direction: column;
+  z-index: 100;
+}
+
+/* Sidebar Logo */
+.sidebar-logo {
+  height: var(--topbar-height);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-md);
+  border-bottom: 1px solid var(--color-border-primary);
+  gap: var(--spacing-sm);
+}
+
+.logo-icon {
+  font-size: 24px;
+  color: var(--color-accent-cyan);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--duration-fast) var(--ease-in-out);
+}
+
+.logo-icon:hover {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 8px rgba(59, 130, 246, 0.4));
+}
+
+.logo-text {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+  white-space: nowrap;
+}
+
+/* Sidebar Menu */
+.sidebar-menu {
+  flex: 1;
+  border-right: none;
+  padding: var(--spacing-md) 0;
+}
+
+.sidebar-menu .ant-menu-item-selected {
+  border-left: 3px solid var(--color-accent-cyan);
+  background-color: var(--color-bg-hover) !important;
+}
+
+.sidebar-menu .ant-menu-item-selected::after {
+  border-right: none;
+}
+
+.sidebar-menu .ant-menu-item {
+  margin: var(--spacing-xs) 0;
+  height: 40px;
+  line-height: 40px;
+}
+
+.sidebar-menu .ant-menu-submenu-title {
+  margin: var(--spacing-xs) 0;
+  height: 40px;
+  line-height: 40px;
+}
+
+/* Sidebar Footer */
+.sidebar-footer {
+  border-top: 1px solid var(--color-border-primary);
+  padding: var(--spacing-md);
+  margin-top: auto;
+}
+
+.sidebar-user-info {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.user-icon {
+  font-size: 32px;
+  color: var(--color-text-secondary);
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-bg-tertiary);
+  border-radius: var(--radius-full);
+}
+
+.user-details {
+  flex: 1;
+  overflow: hidden;
+}
+
+.user-name {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.user-phone {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-tertiary);
+  font-family: var(--font-family-mono);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Collapsed state */
+.app-sidebar.ant-layout-sider-collapsed .sidebar-logo {
+  padding: var(--spacing-md) var(--spacing-sm);
+}
+
+.app-sidebar.ant-layout-sider-collapsed .sidebar-footer {
+  padding: var(--spacing-md) var(--spacing-sm);
+  display: flex;
+  justify-content: center;
+}
+
+.app-sidebar.ant-layout-sider-collapsed .user-icon {
+  width: 36px;
+  height: 36px;
+  font-size: 20px;
+}
+
+/* Sider Trigger - Light Theme */
+.app-sidebar .ant-layout-sider-trigger {
+  background-color: var(--color-bg-secondary) !important;
+  border-top: 1px solid var(--color-border-primary);
+  border-right: 1px solid var(--color-border-primary);
+  color: var(--color-text-secondary) !important;
+  transition: all var(--duration-fast) var(--ease-in-out);
+}
+
+.app-sidebar .ant-layout-sider-trigger:hover {
+  background-color: var(--color-bg-hover) !important;
+  color: var(--color-accent-cyan) !important;
+}
